@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 在线交互图解 + 小白操作台
+    url: https://kaiser-dmr.github.io/esp32-lvm-gadget-static-analysis/
+    about: 先看图解；「看懂遥测」页可以粘贴遥测 JSON 直接判读
+  - name: 完整静态分析报告
+    url: https://github.com/Kaiser-DMr/esp32-lvm-gadget-static-analysis/blob/main/REPORT.md
+    about: 技术细节、前置条件、限制与风险评估

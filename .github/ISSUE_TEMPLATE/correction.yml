@@ -1,0 +1,38 @@
+name: 内容纠错
+description: 报告、交互图解或 README 中有说错 / 说漏 / 过时的地方
+title: "[纠错] "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮忙纠错。请尽量给出**可核对**的依据（偏移、哈希、计算过程、截图或官方文档），方便快速确认。
+  - type: input
+    id: where
+    attributes:
+      label: 位置
+      description: 文件 + 章节，或交互图解里的标签页 / 步骤
+      placeholder: 例：REPORT.md §4.1；或 docs/index.html「看懂文件」→ 虚拟 U 盘地图
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 现在写的是什么？应该是什么？
+      placeholder: 把原文贴出来，并写出你认为正确的说法
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 依据
+      description: 计算过程、文件偏移、hash、复现步骤或文档链接
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 内容不含未脱敏的个人信息（VIN、账号、位置等）
+          required: true

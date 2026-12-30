@@ -1,0 +1,37 @@
+name: 提问 / 讨论
+description: 看图解或报告后还有疑问，或动手时卡在某一步
+title: "[提问] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提问前可以先看：[在线交互图解](https://kaiser-dmr.github.io/esp32-lvm-gadget-static-analysis/) 的「看懂遥测」页可以直接粘贴 JSON 判读，大部分卡点那里有答案。
+  - type: textarea
+    id: question
+    attributes:
+      label: 你想问什么？
+      description: 尽量具体：在哪个页面 / 哪一步、期望什么、实际看到什么
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: 你已经试过什么？
+      description: 看过的章节、跑过的命令、看到的报错或遥测
+    validations:
+      required: false
+  - type: input
+    id: env
+    attributes:
+      label: 环境（可选）
+      placeholder: 例：macOS + Arduino IDE 2.x + esp32 core 3.x；板子 Waveshare ESP32-S3-RS485-CAN
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 内容不含未脱敏的个人信息（VIN、账号、位置等）
+          required: true
