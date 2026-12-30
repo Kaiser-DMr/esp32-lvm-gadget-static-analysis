@@ -1,4 +1,6 @@
-# esp32-lvm-gadget 静态分析报告
+# 2026.26.300.12 root 实现
+
+> esp32-lvm-gadget 静态分析报告
 
 > [!IMPORTANT]
 > **免责声明与授权说明**
