@@ -14,6 +14,7 @@
 
 > 分析对象：`esp32-lvm-gadget(1)(2).zip`
 > 分析方式：仅解压 + 读取字节、解析结构、比对哈希，**未烧录、未运行、未在车机上执行任何操作**。
+> **交互版（推荐先看这个）**：👉 [打开图解 + 小白操作台](https://kaiser-dmr.github.io/esp32-lvm-gadget-static-analysis/)（源码 [`docs/index.html`](./docs/index.html)，单文件、可离线双击打开）
 > 附件：压缩包内的全部原始文件（Arduino sketch、头文件、候选表、三个 `.img.gz` 镜像、证据与说明文档）已原样放在 [`esp32-lvm-gadget/`](./esp32-lvm-gadget) 目录下，未作任何修改。
 
 ---
